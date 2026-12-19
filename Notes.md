@@ -42,4 +42,5 @@ Course Standards:
 4. Run `npm run lint`. Some lint problems are safe to fix automatically with `npm run lint:fix`. Some problems will require manual fixes. Before every commit or pull request, make sure your lint check passes.
 Deploy Your Application
 ---
-1. Log in to Render and create a new Web Service. Connect your GitHub repo and select the main branch. Set the build command to npm install and the start command to node server.js. Select the free plan and click Create Web Service. 
+1. Push your code to GitHub.
+2. Log in to Render and create a new Web Service. Connect your GitHub repo and select the main branch. Set the build command to npm install and the start command to npm start. Select the free plan and click Create Web Service. 

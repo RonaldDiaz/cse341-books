@@ -1,5 +1,5 @@
 // Import the app from app.js.
-import app from "./app";
+import app from "./app.js";
 
 // Set up a PORT constant using the PORT environment variable.
 const PORT = process.env.PORT;
