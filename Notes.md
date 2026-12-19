@@ -43,4 +43,4 @@ Course Standards:
 Deploy Your Application
 ---
 1. Push your code to GitHub.
-2. Log in to Render and create a new Web Service. Connect your GitHub repo and select the main branch. Set the build command to npm install and the start command to npm start. Select the free plan and click Create Web Service. 
+2. Log in to Render and create a new Web Service. Connect your GitHub repo and select the main branch. Set the build command to npm install and the start command to node server.js. Select the free plan and click Create Web Service. 
