@@ -2,7 +2,7 @@
 import app from "./app.js";
 
 // Set up a PORT constant using the PORT environment variable.
-const PORT = process.env.PORT;
+const PORT = process.env.PORT || 3000;
 
 // Throw an error if PORT is missing so you know immediately if the .env file is not being read.
 if (!PORT) {
