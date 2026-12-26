@@ -43,4 +43,49 @@ Course Standards:
 Deploy Your Application
 ---
 1. Push your code to GitHub.
-2. Log in to Render and create a new Web Service. Connect your GitHub repo and select the main branch. Set the build command to npm install and the start command to node server.js. Select the free plan and click Create Web Service. 
+2. Log in to Render and create a new Web Service. Connect your GitHub repo and select the main branch. Set the build command to npm install and the start command to node server.js (do not use npm start, because we are using --env-file=.env there and Render will not find it). Select the free plan and click Create Web Service.
+Create a MongoDB Atlas Cluster
+---
+1. Go to https://www.mongodb.com/cloud/atlas and create an account.
+2. Create a new cluster and name it "books-cluster". Select the free tier, AWS as the provider, and the same region as the Render server.
+3. Click on "Connect" and copy the connection string to the .env file, in a variable named MONGODB_URI. Replace the <password> with the one created.
+4. In the mongodb atlas menu, go to Database -> Data Explorer and create a new database and a collection. Then, click on Add Data -> Insert Document.
+
+Connect to MongoDB Atlas from Your Application
+---
+1. Install the MongoDB Node.js driver:
+``` bash
+    npm install mongodb
+```
+2. Create the src folder, and the db subfolder. Create the file connect.js, which connnects to the database using the .env variable.
+3. In server.js, import the connect function and call it before starting the Express server.
+
+ACTIVITIES WORKFLOW
+---
+1. Develop a detailed specification
+- Understand the feature and its requirements.
+- Research the feature area: Learn abbout the technical aspects of the feature, for example, API endpoints, JSON responses, HTTP status codes, etc.
+- Develop the first version of the spec. Include: Purpose, Data Model (entities, attributes, relationships), API Endpoints (HTTP methods, URL paths, request and response formats), Error Handling (error messages, status codes), and any other relevant information.
+- Evaluate the first version of the spec, looking for bugs, security issues, ambiguities.
+- Develop the final version of the spec, incorporating feedback and improvements.
+2. Create the Plan
+- Break down the feature into smaller tasks.
+- Confirm task order and size.
+- Create the issues in GitHub for each task, including the spec and any relevant information.
+- Evalate the issues.
+3. Implement the Plan.
+- Create a new branch for the feature:
+``` bash
+    git switch -c feature-name
+```
+- Implement the tasks in the order specified in the issue.
+- Commit the changes with clear messages:
+``` bash
+    git add .
+    git commit -m "feature name"
+```
+- Push the branch to GitHub:
+``` bash
+    git push origin feature-name
+```
+- Create a pull request in GitHub.
