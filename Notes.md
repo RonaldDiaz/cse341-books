@@ -96,3 +96,9 @@ ACTIVITIES WORKFLOW
     git pull origin main
     git branch -d feature-name
 ```
+
+Adding Routes Workflow
+---
+1. Create the model function, calling the database, accessing the collection, and performing the operation. Return the result.
+2. Create the controller function with req and res parameters. Call the model function using a try/catch block. Return the result with the status code and JSON response. Return a safe error message in the catch block.
+3. Create the route in the router file, importing the controller function and adding it to the router with the appropriate HTTP method and URL path.
