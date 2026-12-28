@@ -82,10 +82,17 @@ ACTIVITIES WORKFLOW
 - Commit the changes with clear messages:
 ``` bash
     git add .
-    git commit -m "feature name"
+    git commit -m "feature description"
 ```
 - Push the branch to GitHub:
 ``` bash
     git push origin feature-name
 ```
-- Create a pull request in GitHub.
+- Create a pull request in GitHub. In the description, include "Resolves/Closes/Fixes #issue number" for each issue that is resolved by the pull request. Include a summary of the changes made and the steps taken to verify them (can copy from the issue)
+- Merge the pull request in GitHub.
+- Delete the branch after the pull request is merged:
+``` bash
+    git switch main
+    git pull origin main
+    git branch -d feature-name
+```
